@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Playfair+Display:wght@500;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(
+        180deg,
+        #78f78b,
+        #49c474,
+        #239255,
+        #145a38
+    );
+    color:#012b0a;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-family:'Playfair Display',serif;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:600px;
+    font-size:1.1rem;
+}
+
+.scroll{
+    margin-top:30px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(10px);
+    }
+}
+
+.letter{
+    display:flex;
+    justify-content:center;
+    padding:50px 20px;
+}
+
+.letter-card{
+    background:rgba(255,255,255,.55);
+    backdrop-filter:blur(8px);
+    width:800px;
+    max-width:100%;
+    padding:50px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.letter-card h2{
+    font-size:3rem;
+    margin-bottom:20px;
+    font-family:'Playfair Display',serif;
+}
+
+.letter-card p{
+    line-height:2;
+    margin-bottom:20px;
+}
+
+.gallery{
+    padding:80px 8%;
+}
+
+.gallery h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:3rem;
+    font-family:'Playfair Display',serif;
+}
+
+.photo-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    gap:20px;
+}
+
+.photo-grid img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:.4s;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.photo-grid img:hover{
+    transform:scale(1.05);
+}
+
+.memory{
+    width:85%;
+    max-width:900px;
+    margin:60px auto;
+    background:rgba(255,255,255,.45);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:20px;
+}
+
+.memory h2{
+    margin-bottom:15px;
+    font-family:'Playfair Display',serif;
+}
+
+.memory p{
+    line-height:1.8;
+}
+
+footer{
+    text-align:center;
+    padding:80px 20px;
+    font-size:1.5rem;
+    font-family:'Playfair Display',serif;
+}
+/* Mobile Devices */
+@media (max-width: 768px){
+
+    .hero h1{
+        font-size: 2.5rem;
+    }
+
+    .hero p{
+        font-size: 1rem;
+        width: 90%;
+    }
+
+    .letter-card{
+        padding: 25px;
+    }
+
+    .letter-card h2{
+        font-size: 2rem;
+    }
+
+    .gallery h2{
+        font-size: 2rem;
+    }
+
+    .photo-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .photo-grid img{
+        height: auto;
+    }
+
+    .memory{
+        width: 92%;
+        padding: 25px;
+    }
+}       
